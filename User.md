@@ -1,0 +1,5 @@
+- **id** : Number
+- **name** : String
+- **email** : String
+- **password** : String
+- **createAt** : Date
