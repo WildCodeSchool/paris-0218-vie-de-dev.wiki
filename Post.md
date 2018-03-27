@@ -1,7 +1,7 @@
 - **id**: Number
 - **idUser** : Number
-- **post** : String
-- **badVote** : Array of User.email
-- **saltyVote** : Array of User.email
-- **yesVote** : Array of User.email
+- **content** : String
+- **badVotes** : Array of User.id
+- **saltyVotes** : Array of User.id
+- **yesVotes** : Array of User.id
 - **createdAt** : Date
