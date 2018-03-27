@@ -1,5 +1,5 @@
 - **id**: Number
-- **idUser** : Number
+- **userId** : Number
 - **content** : String
 - **badVotes** : Array of User.id
 - **saltyVotes** : Array of User.id
