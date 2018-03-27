@@ -1,0 +1,5 @@
+- **id** : Number
+- **idPost** : Number
+- **idUser** : Number
+- **comment** : String
+- **createdAt** : Date
