@@ -1,0 +1,9 @@
+- **id**: Number
+- **idUser** : Number
+- **post** : String
+- **badVote** : Array of User.email
+- **saltyVote** : Array of User.email
+- **yesVote** : Array of User.email
+- **background** : String 
+- **textColor** : String
+- **createdAt** : Date
